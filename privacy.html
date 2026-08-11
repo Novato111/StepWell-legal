@@ -1,72 +1,813 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stepwell — Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 20px 80px; color: #1a1a1a; line-height: 1.6; }
-  h1 { font-size: 26px; margin-bottom: 4px; }
-  .updated { color: #666; font-size: 14px; margin-bottom: 32px; }
-  h2 { font-size: 18px; margin-top: 36px; }
-  ul { padding-left: 20px; }
-  li { margin-bottom: 6px; }
-  a { color: #F62E7D; }
-  .note { background: #f5f5f7; border-radius: 10px; padding: 14px 16px; font-size: 14px; margin: 20px 0; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Stepwell — Privacy Policy</title>
+
+  <meta
+    name="description"
+    content="Privacy Policy for Stepwell — Step Counter."
+  >
+
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #000000;
+      --border: #242424;
+
+      --text: #F7F7F7;
+      --text-secondary: #B8B8B8;
+      --muted: #8A8A8A;
+      --muted-dark: #666666;
+
+      --pink: #EC4899;
+      --orange: #FF7A45;
+      --green: #22C55E;
+
+      --max-width: 760px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #000000;
+      color: var(--text);
+
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: #FF6B8F;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 34px 0 80px;
+    }
+
+    /* =========================
+       BRAND HEADER
+    ========================= */
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 42px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+      color: #ffffff;
+    }
+
+    .brand-subtitle {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 1px;
+    }
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+
+      color: var(--orange);
+
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+
+      background: linear-gradient(
+        135deg,
+        var(--pink),
+        var(--orange)
+      );
+    }
+
+    h1 {
+      margin: 0;
+
+      font-size: clamp(32px, 7vw, 46px);
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      font-weight: 750;
+
+      color: #ffffff;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 10px 0 0;
+    }
+
+    .intro {
+      color: var(--text-secondary);
+      font-size: 16px;
+      margin: 28px 0 0;
+    }
+
+    /* =========================
+       SUMMARY CARD
+       PURE BLACK
+    ========================= */
+
+    .summary {
+      position: relative;
+      overflow: hidden;
+
+      margin: 28px 0 44px;
+      padding: 22px;
+
+      background: #000000;
+
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .summary::before {
+      content: "";
+
+      position: absolute;
+
+      top: 0;
+      left: 22px;
+      right: 22px;
+
+      height: 1px;
+
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(236, 72, 153, 0.65),
+        rgba(255, 122, 69, 0.65),
+        transparent
+      );
+    }
+
+    .summary-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+
+      margin-bottom: 6px;
+    }
+
+    .summary p {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* =========================
+       SECTIONS
+    ========================= */
+
+    section {
+      margin-top: 42px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+
+      font-size: 20px;
+      line-height: 1.25;
+      letter-spacing: -0.35px;
+      font-weight: 700;
+
+      color: #ffffff;
+    }
+
+    h2::after {
+      content: "";
+
+      display: block;
+
+      width: 34px;
+      height: 3px;
+
+      margin-top: 10px;
+
+      border-radius: 999px;
+
+      background: linear-gradient(
+        90deg,
+        var(--pink),
+        var(--orange)
+      );
+    }
+
+    p {
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+
+      margin: 10px 0;
+      padding-left: 20px;
+
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    li::before {
+      content: "";
+
+      position: absolute;
+
+      left: 1px;
+      top: 0.72em;
+
+      width: 6px;
+      height: 6px;
+
+      border-radius: 50%;
+
+      background: linear-gradient(
+        135deg,
+        var(--pink),
+        var(--orange)
+      );
+    }
+
+    strong {
+      color: #F1F1F1;
+      font-weight: 650;
+    }
+
+    /* =========================
+       INFO CARD
+       PURE BLACK
+    ========================= */
+
+    .info-card {
+      margin-top: 18px;
+      padding: 18px 20px;
+
+      background: #000000;
+
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .info-card p {
+      margin: 0;
+    }
+
+    /* =========================
+       CONTACT CARD
+       PURE BLACK
+    ========================= */
+
+    .contact {
+      margin-top: 18px;
+      padding: 20px;
+
+      background: #000000;
+
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .contact-label {
+      color: var(--muted);
+
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+
+      margin-bottom: 5px;
+    }
+
+    .contact-email {
+      font-size: 16px;
+      font-weight: 600;
+      color: #FF6B8F;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      margin-top: 64px;
+      padding-top: 22px;
+
+      border-top: 1px solid var(--border);
+
+      color: var(--muted-dark);
+
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+
+      margin-bottom: 5px;
+
+      color: #A0A0A0;
+      font-weight: 600;
+    }
+
+    .footer-brand img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+
+    /* =========================
+       MOBILE
+    ========================= */
+
+    @media (max-width: 600px) {
+
+      .page {
+        width: min(calc(100% - 28px), var(--max-width));
+        padding-top: 26px;
+      }
+
+      .brand {
+        margin-bottom: 34px;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+
+      .intro {
+        font-size: 15px;
+      }
+
+      .summary {
+        padding: 19px;
+        border-radius: 16px;
+      }
+
+      section {
+        margin-top: 36px;
+      }
+
+      h2 {
+        font-size: 19px;
+      }
+
+      p,
+      li {
+        font-size: 14px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<h1>Privacy Policy</h1>
-<p class="updated">Last updated: August 11, 2026</p>
+  <main class="page">
 
-<p>Stepwell ("the app") is a step counter and walking tracker. This page explains what data the app
-handles and how.</p>
+    <!-- =========================
+         BRAND
+    ========================== -->
 
-<div class="note"><strong>Short version:</strong> Stepwell has no account system, no analytics, no ads,
-and no servers. Every piece of data it collects is stored only on your device and is never sent
-anywhere.</div>
+    <header class="brand">
 
-<h2>What the app accesses, and why</h2>
-<ul>
-  <li><strong>Step count (Activity Recognition permission):</strong> Stepwell reads your device's built-in
-  step sensor to count your daily steps. This runs locally and is never transmitted off your device.</li>
-  <li><strong>Health Connect (optional):</strong> if you have Android Health Connect installed and grant
-  access, Stepwell can read step data from it to keep counts accurate if the app was closed. This data
-  stays on your device, inside Health Connect and Stepwell's own local storage.</li>
-  <li><strong>Notifications permission:</strong> used only to show reminders and daily summaries that
-  Stepwell schedules locally on your device. There is no push notification server — nothing is sent to
-  or received from the internet for this.</li>
-  <li><strong>Age, weight, height (optional, entered by you):</strong> used only to calculate estimated
-  calories burned and distance walked. Stored locally; never transmitted anywhere.</li>
-  <li><strong>Boot-completed permission:</strong> lets step counting resume automatically after your
-  phone restarts, instead of requiring you to reopen the app.</li>
-</ul>
+      <img
+        src="icon.svg"
+        alt="Stepwell"
+        class="brand-icon"
+      >
 
-<h2>What Stepwell does <em>not</em> do</h2>
-<ul>
-  <li>No account or sign-up, so there's nothing tied to your identity.</li>
-  <li>No analytics or usage tracking SDKs of any kind.</li>
-  <li>No advertising or ad networks.</li>
-  <li>No data is sold, shared, or transmitted to any third party or server — the app has no backend.</li>
-  <li>No location tracking or GPS access.</li>
-</ul>
+      <div>
+        <div class="brand-name">Stepwell</div>
+        <div class="brand-subtitle">Step Counter</div>
+      </div>
 
-<h2>Data storage and deletion</h2>
-<p>All data (steps, streaks, achievements, your profile info, settings) is stored in a local database on
-your device only. You can delete it at any time from within the app (Profile → Reset All Data), or by
-uninstalling the app, which removes all associated data immediately.</p>
+    </header>
 
-<h2>Children's privacy</h2>
-<p>Stepwell is not directed at children under 13, and does not knowingly collect information from
-children under 13.</p>
 
-<h2>Changes to this policy</h2>
-<p>If this policy changes, the updated version will be posted at this same URL with a new "last updated"
-date.</p>
+    <!-- =========================
+         HERO
+    ========================== -->
 
-<h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:sunnysarje@gmail.com">sunnysarje@gmail.com</a></p>
+    <div class="hero">
+
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Privacy
+      </div>
+
+      <h1>Privacy Policy</h1>
+
+      <p class="updated">
+        Last updated: August 11, 2026
+      </p>
+
+      <p class="intro">
+        Stepwell is a step counter and walking tracker designed to keep
+        your activity data simple, useful, and private.
+      </p>
+
+    </div>
+
+
+    <!-- =========================
+         SHORT VERSION
+    ========================== -->
+
+    <div class="summary">
+
+      <div class="summary-title">
+        The short version
+      </div>
+
+      <p>
+        Stepwell does not require an account. Your step history,
+        achievements, streaks, goals, and profile settings are stored
+        locally on your device. Stepwell does not operate its own
+        backend for storing your activity data.
+      </p>
+
+    </div>
+
+
+    <!-- =========================
+         WHAT STEPwell ACCESSES
+    ========================== -->
+
+    <section>
+
+      <h2>What Stepwell accesses</h2>
+
+      <ul>
+
+        <li>
+          <strong>Physical Activity / Activity Recognition:</strong>
+          Stepwell uses your device's activity and step-sensor
+          capabilities to count your steps. This information is used
+          to provide your step count and activity statistics.
+        </li>
+
+        <li>
+          <strong>Health Connect (if enabled):</strong>
+          If you choose to grant Health Connect access, Stepwell may
+          read available step information to help maintain accurate
+          activity totals. Health data is used only for the app's
+          activity features.
+        </li>
+
+        <li>
+          <strong>Notifications:</strong>
+          If you grant notification permission, Stepwell can send
+          locally scheduled reminders, streak alerts, daily reports,
+          goal celebrations, and achievement notifications.
+        </li>
+
+        <li>
+          <strong>Age, weight, and height:</strong>
+          Information you optionally enter is used to personalize
+          estimated calorie and distance calculations and to improve
+          step-length estimation.
+        </li>
+
+        <li>
+          <strong>Device restart:</strong>
+          Where supported by the operating system, Stepwell may use
+          background/startup capabilities so step tracking can resume
+          after your device restarts.
+        </li>
+
+      </ul>
+
+    </section>
+
+
+    <!-- =========================
+         LOCAL STORAGE
+    ========================== -->
+
+    <section>
+
+      <h2>How your data is stored</h2>
+
+      <p>
+        Stepwell stores your activity history, streaks, achievements,
+        goals, profile settings, and related preferences locally on
+        your device.
+      </p>
+
+      <p>
+        The current version does not require an account and does not
+        upload your step history to a Stepwell server.
+      </p>
+
+      <div class="info-card">
+
+        <p>
+          <strong>Your activity stays on your device.</strong><br>
+          Stepwell's core tracking features are designed to work
+          without sending your personal activity history to a
+          Stepwell backend.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         ADVERTISING
+    ========================== -->
+
+    <section>
+
+      <h2>Advertising</h2>
+
+      <p>
+        Stepwell is free to use and may display advertisements through
+        Google AdMob. AdMob is a third-party advertising service and
+        may process information according to Google's own privacy
+        policies and applicable settings.
+      </p>
+
+      <p>
+        Stepwell also offers an optional one-time purchase to remove
+        advertisements.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         WHAT STEPwell DOES NOT DO
+    ========================== -->
+
+    <section>
+
+      <h2>What Stepwell does not do</h2>
+
+      <ul>
+
+        <li>
+          <strong>No account required:</strong>
+          You can use Stepwell without creating a Stepwell account.
+        </li>
+
+        <li>
+          <strong>No Stepwell activity backend:</strong>
+          Stepwell does not upload your step history to its own
+          server in the current version.
+        </li>
+
+        <li>
+          <strong>No GPS tracking:</strong>
+          Stepwell does not require GPS or location tracking to count
+          your steps.
+        </li>
+
+        <li>
+          <strong>No sale of activity data:</strong>
+          Stepwell does not sell your step history or profile
+          information.
+        </li>
+
+        <li>
+          <strong>No wearable required:</strong>
+          Stepwell's core step tracking is designed to work using
+          supported phone sensors.
+        </li>
+
+      </ul>
+
+    </section>
+
+
+    <!-- =========================
+         NOTIFICATIONS
+    ========================== -->
+
+    <section>
+
+      <h2>Notifications</h2>
+
+      <p>
+        Notifications are optional. If enabled, Stepwell can use them
+        to remind you about your daily goal, warn you when a streak
+        may be at risk, provide daily activity summaries, and notify
+        you when achievements are unlocked.
+      </p>
+
+      <p>
+        These notifications are scheduled by the app on your device
+        and do not require a Stepwell push-notification account.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         DATA DELETION
+    ========================== -->
+
+    <section>
+
+      <h2>Data deletion</h2>
+
+      <p>
+        You can remove your locally stored Stepwell data using the
+        data-reset option available in the app, where provided.
+        You can also remove locally stored app data through your
+        device's Android settings or by uninstalling Stepwell.
+      </p>
+
+      <p>
+        Because the current version does not maintain a Stepwell
+        account or cloud activity database, there is no Stepwell
+        server account that needs to be deleted.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         THIRD PARTY SERVICES
+    ========================== -->
+
+    <section>
+
+      <h2>Third-party services</h2>
+
+      <p>
+        Stepwell may use third-party platform services required for
+        functionality or advertising, including Google AdMob and
+        Android platform services such as Health Connect when you
+        choose to use them.
+      </p>
+
+      <p>
+        Those services operate under their own privacy policies and
+        terms. Stepwell does not control how third-party services
+        process information.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         CHILDREN
+    ========================== -->
+
+    <section>
+
+      <h2>Children's privacy</h2>
+
+      <p>
+        Stepwell is a general health and fitness application and is
+        not primarily designed for children. We do not knowingly
+        collect personal information from children through a
+        Stepwell account because Stepwell does not require an account
+        for its core features.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         CHANGES
+    ========================== -->
+
+    <section>
+
+      <h2>Changes to this policy</h2>
+
+      <p>
+        We may update this Privacy Policy from time to time as
+        Stepwell's features or services change. When we make changes,
+        the updated policy will be published at this same URL and the
+        "Last updated" date will be changed accordingly.
+      </p>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section>
+
+      <h2>Contact</h2>
+
+      <p>
+        If you have questions about this Privacy Policy or how
+        Stepwell handles information, you can contact us at:
+      </p>
+
+      <div class="contact">
+
+        <div class="contact-label">
+          Privacy &amp; Support
+        </div>
+
+        <a
+          class="contact-email"
+          href="mailto:sunnysarje@gmail.com"
+        >
+          sunnysarje@gmail.com
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+      <div class="footer-brand">
+
+        <img
+          src="icon.svg"
+          alt=""
+        >
+
+        Stepwell
+
+      </div>
+
+      <div>
+        Stepwell — Step Counter
+      </div>
+
+    </footer>
+
+  </main>
 
 </body>
 </html>
